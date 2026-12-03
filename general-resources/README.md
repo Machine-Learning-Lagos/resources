@@ -22,6 +22,7 @@ Explore how AI is transforming various sectors, such as:
 - Finance.
 - Agriculture.
 - Transportation.
+- [Robotics and embodied AI resources](robotics-and-embodied-ai.md).
 - Retail.
 
 ### 3. Essential Tools and Frameworks
